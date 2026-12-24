@@ -3590,228 +3590,268 @@
       "walk_min": 9,
       "name": "プロムナード東伏見",
       "skcs": "西東京市"
+    },
+    "20_1300": {
+      "commute_min": 43,
+      "has_elevator": true,
+      "walk_min": 11,
+      "name": "竹の塚第一",
+      "skcs": "足立区"
+    },
+    "20_1600": {
+      "commute_min": 40,
+      "has_elevator": true,
+      "walk_min": 8,
+      "name": "栗原",
+      "skcs": "足立区"
+    },
+    "20_3800": {
+      "commute_min": 42,
+      "has_elevator": false,
+      "walk_min": 14,
+      "name": "エステート一之江（エステート松江）",
+      "skcs": "江戸川区"
+    },
+    "20_2720": {
+      "commute_min": 61,
+      "has_elevator": true,
+      "walk_min": 5,
+      "name": "多摩ニュータウン　松が谷",
+      "skcs": "八王子市"
+    },
+    "20_4490": {
+      "commute_min": 61,
+      "has_elevator": true,
+      "walk_min": 4,
+      "name": "多摩ニュータウン ライブ長池 コリナス長池",
+      "skcs": "八王子市"
+    },
+    "20_5080": {
+      "commute_min": 61,
+      "has_elevator": false,
+      "walk_min": 10,
+      "name": "多摩ニュータウン ライブ長池 蓮生寺公園通り二番街",
+      "skcs": "八王子市"
+    },
+    "20_4110": {
+      "commute_min": 58,
+      "has_elevator": false,
+      "walk_min": 99,
+      "name": "滝山東",
+      "skcs": "東久留米市"
+    },
+    "20_2060": {
+      "commute_min": 61,
+      "has_elevator": true,
+      "walk_min": 32,
+      "name": "多摩ニュータウン 諏訪（グリーンメゾン諏訪－２）",
+      "skcs": "多摩市"
+    },
+    "20_2070": {
+      "commute_min": 61,
+      "has_elevator": true,
+      "walk_min": 26,
+      "name": "多摩ニュータウン 永山（永山二丁目）",
+      "skcs": "多摩市"
+    },
+    "20_2710": {
+      "commute_min": 61,
+      "has_elevator": true,
+      "walk_min": 99,
+      "name": "多摩ニュータウン 豊ヶ丘（グリーンメゾン豊ヶ丘－６）",
+      "skcs": "多摩市"
     }
   },
   "rooms": {
-    "000025507": {
+    "000012206": {
+      "danchi_id": "20_1300",
+      "name": "12号棟206号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206",
+      "rent": 82500,
+      "commonfee": 3500,
+      "madori": "2DK",
+      "area": 40.0,
+      "floor": 2
+    },
+    "000012305": {
       "danchi_id": "20_1310",
-      "name": "25号棟507号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000025507",
-      "rent": 75000,
+      "name": "12号棟305号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305",
+      "rent": 78600,
       "commonfee": 4800,
       "madori": "2DK",
       "area": 39.0,
-      "floor": 5
+      "floor": 3
     },
-    "000110504": {
-      "danchi_id": "20_1370",
-      "name": "11号棟504号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1370_room.html?JKSS=000110504",
-      "rent": 100800,
-      "commonfee": 3700,
-      "madori": "2LDK",
-      "area": 50.0,
-      "floor": 5
-    },
-    "000130603": {
-      "danchi_id": "20_4481",
-      "name": "13号棟603号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000130603",
-      "rent": 97800,
-      "commonfee": 6600,
-      "madori": "1DK",
-      "area": 39.0,
-      "floor": 6
-    },
-    "000010105": {
-      "danchi_id": "20_5250",
-      "name": "1号棟105号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000010105",
-      "rent": 94400,
-      "commonfee": 9900,
-      "madori": "1DK",
-      "area": 38.0,
-      "floor": 1
-    },
-    "000010408": {
-      "danchi_id": "20_5250",
-      "name": "1号棟408号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000010408",
-      "rent": 101100,
-      "commonfee": 9900,
-      "madori": "1DK",
-      "area": 38.0,
+    "000004401": {
+      "danchi_id": "20_1600",
+      "name": "4号棟401号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000004401",
+      "rent": 82200,
+      "commonfee": 4270,
+      "madori": "2DK",
+      "area": 40.0,
       "floor": 4
     },
-    "233050203": {
+    "000010211": {
+      "danchi_id": "20_3800",
+      "name": "1号棟211号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010211",
+      "rent": 91200,
+      "commonfee": 5000,
+      "madori": "1DK",
+      "area": 41.0,
+      "floor": 2
+    },
+    "233051011": {
       "danchi_id": "20_2250",
-      "name": "2-33-5号棟203号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233050203",
-      "rent": 96000,
+      "name": "2-33-5号棟1011号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
+      "rent": 94500,
       "commonfee": 4200,
       "madori": "2DK",
       "area": 46.0,
-      "floor": 2
+      "floor": 10
     },
-    "001120513": {
+    "001080509": {
       "danchi_id": "20_2600",
-      "name": "1-12号棟513号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001120513",
-      "rent": 47200,
+      "name": "1-8号棟509号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001080509",
+      "rent": 56600,
       "commonfee": 4500,
-      "madori": "2DK",
-      "area": 42.0,
+      "madori": "3DK",
+      "area": 53.0,
       "floor": 5
     },
-    "001140210": {
+    "001090504": {
       "danchi_id": "20_2600",
-      "name": "1-14号棟210号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001140210",
-      "rent": 53000,
+      "name": "1-9号棟504号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001090504",
+      "rent": 56600,
       "commonfee": 4500,
-      "madori": "2DK",
-      "area": 42.0,
-      "floor": 2
+      "madori": "3DK",
+      "area": 53.0,
+      "floor": 5
     },
-    "003020309": {
+    "001100402": {
       "danchi_id": "20_2600",
-      "name": "3-2号棟309号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=003020309",
-      "rent": 56200,
+      "name": "1-10号棟402号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=001100402",
+      "rent": 60900,
       "commonfee": 4500,
-      "madori": "3K",
-      "area": 48.0,
-      "floor": 3
-    },
-    "003030407": {
-      "danchi_id": "20_2600",
-      "name": "3-3号棟407号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=003030407",
-      "rent": 56200,
-      "commonfee": 4500,
-      "madori": "3K",
-      "area": 48.0,
+      "madori": "3DK",
+      "area": 53.0,
       "floor": 4
     },
-    "003060309": {
-      "danchi_id": "20_2600",
-      "name": "3-6号棟309号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2600_room.html?JKSS=003060309",
-      "rent": 56200,
-      "commonfee": 4500,
-      "madori": "3K",
-      "area": 48.0,
+    "027010303": {
+      "danchi_id": "20_2720",
+      "name": "27-1号棟303号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2720_room.html?JKSS=027010303",
+      "rent": 89100,
+      "commonfee": 5000,
+      "madori": "2LDK",
+      "area": 62.0,
       "floor": 3
     },
-    "000990701": {
-      "danchi_id": "20_3370",
-      "name": "99号棟701号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3370_room.html?JKSS=000990701",
-      "rent": 74900,
-      "commonfee": 4900,
-      "madori": "3DK",
-      "area": 68.0,
-      "floor": 7
+    "030050506": {
+      "danchi_id": "20_2720",
+      "name": "30-5号棟506号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2720_room.html?JKSS=030050506",
+      "rent": 75200,
+      "commonfee": 5700,
+      "madori": "1LDK",
+      "area": 50.0,
+      "floor": 5
     },
-    "002030506": {
+    "002010501": {
       "danchi_id": "20_4080",
-      "name": "3号棟506号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=002030506",
-      "rent": 89600,
+      "name": "1号棟501号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=002010501",
+      "rent": 92500,
       "commonfee": 3700,
       "madori": "3LDK",
       "area": 75.0,
       "floor": 5
     },
-    "109010511": {
+    "002010507": {
       "danchi_id": "20_4080",
-      "name": "511号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=109010511",
-      "rent": 87600,
-      "commonfee": 4200,
-      "madori": "1LDK",
-      "area": 51.0,
-      "floor": 5
-    },
-    "000006506": {
-      "danchi_id": "20_2130",
-      "name": "6号棟506号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000006506",
-      "rent": 0,
-      "commonfee": 2950,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 5
-    },
-    "000008501": {
-      "danchi_id": "20_2130",
-      "name": "8号棟501号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000008501",
-      "rent": 75500,
-      "commonfee": 2950,
-      "madori": "2LDK",
-      "area": 56.0,
-      "floor": 5
-    },
-    "000014404": {
-      "danchi_id": "20_2130",
-      "name": "14号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000014404",
-      "rent": 72500,
-      "commonfee": 2950,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 4
-    },
-    "000026402": {
-      "danchi_id": "20_2130",
-      "name": "26号棟402号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000026402",
-      "rent": 100200,
-      "commonfee": 3400,
-      "madori": "2LDK",
-      "area": 69.0,
-      "floor": 4
-    },
-    "000002304": {
-      "danchi_id": "20_2140",
-      "name": "2号棟304号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2140_room.html?JKSS=000002304",
-      "rent": 79300,
+      "name": "1号棟507号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4080_room.html?JKSS=002010507",
+      "rent": 81100,
       "commonfee": 3700,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 3
-    },
-    "000007305": {
-      "danchi_id": "20_2140",
-      "name": "7号棟305号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2140_room.html?JKSS=000007305",
-      "rent": 77700,
-      "commonfee": 3700,
-      "madori": "2LDK",
-      "area": 56.0,
-      "floor": 3
-    },
-    "000019306": {
-      "danchi_id": "20_2140",
-      "name": "19号棟306号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2140_room.html?JKSS=000019306",
-      "rent": 73000,
-      "commonfee": 3700,
-      "madori": "2LDK",
-      "area": 52.0,
-      "floor": 3
-    },
-    "000045101": {
-      "danchi_id": "20_3670",
-      "name": "45号棟101号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3670_room.html?JKSS=000045101",
-      "rent": 0,
-      "commonfee": 4300,
       "madori": "3LDK",
-      "area": 86.0,
-      "floor": 1
+      "area": 65.0,
+      "floor": 5
+    },
+    "013020401": {
+      "danchi_id": "20_4490",
+      "name": "13-2号棟401号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=013020401",
+      "rent": 105600,
+      "commonfee": 4000,
+      "madori": "3DK",
+      "area": 64.0,
+      "floor": 4
+    },
+    "013040402": {
+      "danchi_id": "20_4490",
+      "name": "13-4号棟402号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=013040402",
+      "rent": 102200,
+      "commonfee": 4000,
+      "madori": "2DK",
+      "area": 65.0,
+      "floor": 4
+    },
+    "216010308": {
+      "danchi_id": "20_4490",
+      "name": "2-16-1号棟308号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216010308",
+      "rent": 107200,
+      "commonfee": 4800,
+      "madori": "3DK",
+      "area": 67.0,
+      "floor": 3
+    },
+    "216020602": {
+      "danchi_id": "20_4490",
+      "name": "2-16-2号棟602号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216020602",
+      "rent": 91600,
+      "commonfee": 4800,
+      "madori": "1DK",
+      "area": 42.0,
+      "floor": 6
+    },
+    "216021403": {
+      "danchi_id": "20_4490",
+      "name": "2-16-2号棟1403号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4490_room.html?JKSS=216021403",
+      "rent": 92200,
+      "commonfee": 4800,
+      "madori": "1DK",
+      "area": 42.0,
+      "floor": 14
+    },
+    "000030501": {
+      "danchi_id": "20_5080",
+      "name": "3号棟501号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5080_room.html?JKSS=000030501",
+      "rent": 105200,
+      "commonfee": 5300,
+      "madori": "2LDK",
+      "area": 64.0,
+      "floor": 5
+    },
+    "000026707": {
+      "danchi_id": "20_2130",
+      "name": "26号棟707号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2130_room.html?JKSS=000026707",
+      "rent": 89500,
+      "commonfee": 3400,
+      "madori": "1LDK",
+      "area": 54.0,
+      "floor": 7
     },
     "000310001": {
       "danchi_id": "20_3670",
@@ -3823,295 +3863,105 @@
       "area": 92.0,
       "floor": 1
     },
-    "000060215": {
-      "danchi_id": "20_3380",
-      "name": "6号棟215号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3380_room.html?JKSS=000060215",
-      "rent": 96300,
-      "commonfee": 5700,
-      "madori": "3DK",
-      "area": 65.0,
-      "floor": 2
-    },
-    "000080205": {
-      "danchi_id": "20_3380",
-      "name": "8号棟205号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3380_room.html?JKSS=000080205",
-      "rent": 88500,
-      "commonfee": 5700,
-      "madori": "3DK",
-      "area": 59.0,
-      "floor": 2
-    },
-    "000080206": {
-      "danchi_id": "20_3380",
-      "name": "8号棟206号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3380_room.html?JKSS=000080206",
-      "rent": 90100,
-      "commonfee": 5700,
-      "madori": "3DK",
-      "area": 59.0,
-      "floor": 2
-    },
-    "000081408": {
-      "danchi_id": "20_3380",
-      "name": "8号棟1408号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3380_room.html?JKSS=000081408",
-      "rent": 85400,
-      "commonfee": 5700,
-      "madori": "3DK",
-      "area": 59.0,
-      "floor": 14
-    },
-    "000012508": {
+    "000018404": {
       "danchi_id": "20_1320",
-      "name": "12号棟508号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1320_room.html?JKSS=000012508",
-      "rent": 102800,
+      "name": "18号棟404号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1320_room.html?JKSS=000018404",
+      "rent": 107400,
       "commonfee": 3800,
-      "madori": "2LDK",
+      "madori": "3DK",
       "area": 53.0,
-      "floor": 5
+      "floor": 4
     },
-    "000057512": {
-      "danchi_id": "20_1320",
-      "name": "57号棟512号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1320_room.html?JKSS=000057512",
-      "rent": 91500,
-      "commonfee": 3800,
-      "madori": "3DK",
-      "area": 50.0,
-      "floor": 5
+    "000203405": {
+      "danchi_id": "20_1670",
+      "name": "2-3号棟405号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000203405",
+      "rent": 58300,
+      "commonfee": 4000,
+      "madori": "2DK",
+      "area": 45.0,
+      "floor": 4
     },
-    "000101507": {
-      "danchi_id": "20_1630",
-      "name": "1-1号棟507号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1630_room.html?JKSS=000101507",
-      "rent": 63900,
-      "commonfee": 3700,
-      "madori": "3DK",
-      "area": 50.0,
-      "floor": 5
-    },
-    "000202504": {
-      "danchi_id": "20_1630",
-      "name": "2-2号棟504号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1630_room.html?JKSS=000202504",
-      "rent": 63900,
-      "commonfee": 3700,
+    "000305403": {
+      "danchi_id": "20_1670",
+      "name": "3-5号棟403号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000305403",
+      "rent": 65500,
+      "commonfee": 4000,
       "madori": "2LDK",
-      "area": 50.0,
+      "area": 56.0,
+      "floor": 4
+    },
+    "000408505": {
+      "danchi_id": "20_1670",
+      "name": "4-8号棟505号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000408505",
+      "rent": 64000,
+      "commonfee": 4000,
+      "madori": "3DK",
+      "area": 56.0,
       "floor": 5
     },
-    "000301504": {
-      "danchi_id": "20_1630",
-      "name": "3-1号棟504号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1630_room.html?JKSS=000301504",
-      "rent": 63900,
-      "commonfee": 3700,
-      "madori": "2LDK",
-      "area": 50.0,
-      "floor": 5
+    "000603205": {
+      "danchi_id": "20_1670",
+      "name": "6-3号棟205号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000603205",
+      "rent": 73400,
+      "commonfee": 4000,
+      "madori": "3DK",
+      "area": 56.0,
+      "floor": 2
     },
-    "000406507": {
-      "danchi_id": "20_1630",
-      "name": "4-6号棟507号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1630_room.html?JKSS=000406507",
+    "000606302": {
+      "danchi_id": "20_1670",
+      "name": "6-6号棟302号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000606302",
+      "rent": 72100,
+      "commonfee": 4000,
+      "madori": "3DK",
+      "area": 56.0,
+      "floor": 3
+    },
+    "001003305": {
+      "danchi_id": "20_1930",
+      "name": "1-3号棟305号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=001003305",
       "rent": 58000,
-      "commonfee": 3700,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 5
-    },
-    "000303202": {
-      "danchi_id": "20_1670",
-      "name": "3-3号棟202号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000303202",
-      "rent": 69600,
-      "commonfee": 4000,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 2
-    },
-    "000305204": {
-      "danchi_id": "20_1670",
-      "name": "3-5号棟204号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000305204",
-      "rent": 69600,
-      "commonfee": 4000,
-      "madori": "2LDK",
-      "area": 56.0,
-      "floor": 2
-    },
-    "000417206": {
-      "danchi_id": "20_1670",
-      "name": "4-17号棟206号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000417206",
-      "rent": 70000,
-      "commonfee": 4000,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 2
-    },
-    "000507402": {
-      "danchi_id": "20_1670",
-      "name": "5-7号棟402号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000507402",
-      "rent": 0,
-      "commonfee": 4000,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 4
-    },
-    "000512508": {
-      "danchi_id": "20_1670",
-      "name": "5-12号棟508号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1670_room.html?JKSS=000512508",
-      "rent": 59900,
-      "commonfee": 4000,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 5
-    },
-    "003012401": {
-      "danchi_id": "20_1930",
-      "name": "3-12号棟401号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=003012401",
-      "rent": 62200,
       "commonfee": 3000,
-      "madori": "3DK",
-      "area": 56.0,
-      "floor": 4
-    },
-    "003016402": {
-      "danchi_id": "20_1930",
-      "name": "3-16号棟402号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=003016402",
-      "rent": 54400,
-      "commonfee": 3000,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 4
-    },
-    "003020404": {
-      "danchi_id": "20_1930",
-      "name": "3-20号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=003020404",
-      "rent": 54400,
-      "commonfee": 3000,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 4
-    },
-    "000110404": {
-      "danchi_id": "20_3600",
-      "name": "11号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3600_room.html?JKSS=000110404",
-      "rent": 83000,
-      "commonfee": 4800,
-      "madori": "3LDK",
-      "area": 78.0,
-      "floor": 4
-    },
-    "000130302": {
-      "danchi_id": "20_3600",
-      "name": "13号棟302号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3600_room.html?JKSS=000130302",
-      "rent": 79500,
-      "commonfee": 4800,
-      "madori": "3LDK",
-      "area": 72.0,
-      "floor": 3
-    },
-    "000940306": {
-      "danchi_id": "20_3600",
-      "name": "94号棟306号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3600_room.html?JKSS=000940306",
-      "rent": 84900,
-      "commonfee": 4800,
-      "madori": "3LDK",
-      "area": 79.0,
-      "floor": 3
-    },
-    "000104508": {
-      "danchi_id": "20_1290",
-      "name": "1-4号棟508号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1290_room.html?JKSS=000104508",
-      "rent": 71300,
-      "commonfee": 2770,
-      "madori": "3DK",
-      "area": 50.0,
-      "floor": 5
-    },
-    "000114304": {
-      "danchi_id": "20_1290",
-      "name": "1-14号棟304号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1290_room.html?JKSS=000114304",
-      "rent": 93500,
-      "commonfee": 2770,
-      "madori": "4K",
-      "area": 61.0,
-      "floor": 3
-    },
-    "000206410": {
-      "danchi_id": "20_1290",
-      "name": "2-6号棟410号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1290_room.html?JKSS=000206410",
-      "rent": 74200,
-      "commonfee": 2770,
-      "madori": "3DK",
-      "area": 50.0,
-      "floor": 4
-    },
-    "000330403": {
-      "danchi_id": "20_1970",
-      "name": "33号棟403号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1970_room.html?JKSS=000330403",
-      "rent": 66100,
-      "commonfee": 4300,
-      "madori": "3DK",
-      "area": 54.0,
-      "floor": 4
-    },
-    "000360303": {
-      "danchi_id": "20_1970",
-      "name": "36号棟303号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1970_room.html?JKSS=000360303",
-      "rent": 57300,
-      "commonfee": 4300,
-      "madori": "1LDK",
-      "area": 45.0,
-      "floor": 3
-    },
-    "000470305": {
-      "danchi_id": "20_1970",
-      "name": "47号棟305号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1970_room.html?JKSS=000470305",
-      "rent": 58200,
-      "commonfee": 4300,
       "madori": "2DK",
       "area": 45.0,
       "floor": 3
     },
-    "000030514": {
+    "001004301": {
+      "danchi_id": "20_1930",
+      "name": "1-4号棟301号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1930_room.html?JKSS=001004301",
+      "rent": 58000,
+      "commonfee": 3000,
+      "madori": "3K",
+      "area": 45.0,
+      "floor": 3
+    },
+    "000030308": {
       "danchi_id": "20_4360",
-      "name": "3号棟514号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000030514",
-      "rent": 93900,
+      "name": "3号棟308号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000030308",
+      "rent": 93800,
       "commonfee": 2700,
       "madori": "2DK",
       "area": 51.0,
-      "floor": 5
+      "floor": 3
     },
-    "000061201": {
+    "000041111": {
       "danchi_id": "20_4360",
-      "name": "6号棟1201号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000061201",
-      "rent": 109700,
+      "name": "4号棟1111号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4360_room.html?JKSS=000041111",
+      "rent": 96500,
       "commonfee": 2700,
       "madori": "2DK",
-      "area": 57.0,
-      "floor": 12
+      "area": 55.0,
+      "floor": 11
     },
     "000020503": {
       "danchi_id": "20_3850",
@@ -4123,323 +3973,253 @@
       "area": 94.0,
       "floor": 5
     },
-    "000114404": {
-      "danchi_id": "20_1350",
-      "name": "1-14号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000114404",
-      "rent": 90600,
-      "commonfee": 2800,
-      "madori": "3DK",
-      "area": 50.0,
+    "000080304": {
+      "danchi_id": "20_3850",
+      "name": "8号棟304号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3850_room.html?JKSS=000080304",
+      "rent": 95600,
+      "commonfee": 1800,
+      "madori": "3LDK",
+      "area": 70.0,
+      "floor": 3
+    },
+    "000080403": {
+      "danchi_id": "20_3850",
+      "name": "8号棟403号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3850_room.html?JKSS=000080403",
+      "rent": 94000,
+      "commonfee": 1800,
+      "madori": "3LDK",
+      "area": 70.0,
       "floor": 4
     },
-    "000204401": {
+    "000124106": {
       "danchi_id": "20_1350",
-      "name": "2-4号棟401号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000204401",
-      "rent": 75200,
+      "name": "1-24号棟106号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000124106",
+      "rent": 109300,
       "commonfee": 2800,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 4
-    },
-    "000207506": {
-      "danchi_id": "20_1350",
-      "name": "2-7号棟506号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000207506",
-      "rent": 79300,
-      "commonfee": 2800,
-      "madori": "3DK",
-      "area": 50.0,
-      "floor": 5
-    },
-    "000030504": {
-      "danchi_id": "20_4070",
-      "name": "3号棟504号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4070_room.html?JKSS=000030504",
-      "rent": 92800,
-      "commonfee": 3400,
-      "madori": "2DK",
-      "area": 60.0,
-      "floor": 5
-    },
-    "000050602": {
-      "danchi_id": "20_2520",
-      "name": "5号棟602号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000050602",
-      "rent": 0,
-      "commonfee": 3000,
-      "madori": "1LDK",
-      "area": 43.0,
-      "floor": 6
-    },
-    "000120503": {
-      "danchi_id": "20_2520",
-      "name": "12号棟503号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000120503",
-      "rent": 59700,
-      "commonfee": 3000,
-      "madori": "2DK",
-      "area": 45.0,
-      "floor": 5
-    },
-    "000525403": {
-      "danchi_id": "20_1580",
-      "name": "5-2-5号棟403号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1580_room.html?JKSS=000525403",
-      "rent": 58200,
-      "commonfee": 3000,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 4
-    },
-    "000525502": {
-      "danchi_id": "20_1580",
-      "name": "5-2-5号棟502号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1580_room.html?JKSS=000525502",
-      "rent": 56500,
-      "commonfee": 3000,
-      "madori": "3K",
-      "area": 45.0,
-      "floor": 5
-    },
-    "000121508": {
-      "danchi_id": "20_1730",
-      "name": "1-21号棟508号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1730_room.html?JKSS=000121508",
-      "rent": 89600,
-      "commonfee": 2900,
       "madori": "3DK",
       "area": 61.0,
-      "floor": 5
-    },
-    "000122502": {
-      "danchi_id": "20_1730",
-      "name": "1-22号棟502号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1730_room.html?JKSS=000122502",
-      "rent": 61800,
-      "commonfee": 2900,
-      "madori": "2DK",
-      "area": 40.0,
-      "floor": 5
-    },
-    "000040104": {
-      "danchi_id": "20_6880",
-      "name": "4号棟104号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6880_room.html?JKSS=000040104",
-      "rent": 97200,
-      "commonfee": 6100,
-      "madori": "1DK",
-      "area": 44.0,
       "floor": 1
     },
-    "000040207": {
-      "danchi_id": "20_6880",
-      "name": "4号棟207号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6880_room.html?JKSS=000040207",
-      "rent": 103800,
-      "commonfee": 6100,
-      "madori": "2DK",
-      "area": 50.0,
-      "floor": 2
-    },
-    "000050706": {
-      "danchi_id": "20_6880",
-      "name": "5号棟706号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6880_room.html?JKSS=000050706",
-      "rent": 108200,
-      "commonfee": 6100,
-      "madori": "2DK",
-      "area": 50.0,
-      "floor": 7
-    },
-    "000060807": {
-      "danchi_id": "20_6880",
-      "name": "6号棟807号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6880_room.html?JKSS=000060807",
-      "rent": 108500,
-      "commonfee": 6100,
-      "madori": "2DK",
-      "area": 50.0,
-      "floor": 8
-    },
-    "000040201": {
-      "danchi_id": "20_1870",
-      "name": "4号棟201号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000040201",
-      "rent": 64400,
-      "commonfee": 4750,
-      "madori": "2DK",
-      "area": 50.0,
-      "floor": 2
-    },
-    "000060408": {
-      "danchi_id": "20_1870",
-      "name": "6号棟408号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000060408",
-      "rent": 64400,
-      "commonfee": 4750,
-      "madori": "2LDK",
-      "area": 56.0,
-      "floor": 4
-    },
-    "000260410": {
-      "danchi_id": "20_1870",
-      "name": "26号棟410号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000260410",
-      "rent": 0,
-      "commonfee": 4750,
-      "madori": "2LDK",
-      "area": 56.0,
-      "floor": 4
-    },
-    "000280301": {
-      "danchi_id": "20_1870",
-      "name": "28号棟301号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000280301",
-      "rent": 63000,
-      "commonfee": 4750,
-      "madori": "3K",
+    "000126302": {
+      "danchi_id": "20_1350",
+      "name": "1-26号棟302号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000126302",
+      "rent": 93000,
+      "commonfee": 2800,
+      "madori": "3DK",
       "area": 50.0,
       "floor": 3
     },
-    "103030204": {
+    "000126507": {
+      "danchi_id": "20_1350",
+      "name": "1-26号棟507号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1350_room.html?JKSS=000126507",
+      "rent": 92200,
+      "commonfee": 2800,
+      "madori": "2LDK",
+      "area": 50.0,
+      "floor": 5
+    },
+    "000020506": {
+      "danchi_id": "20_2520",
+      "name": "2号棟506号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000020506",
+      "rent": 61500,
+      "commonfee": 3000,
+      "madori": "3DK",
+      "area": 52.0,
+      "floor": 5
+    },
+    "000160402": {
+      "danchi_id": "20_2520",
+      "name": "16号棟402号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2520_room.html?JKSS=000160402",
+      "rent": 64300,
+      "commonfee": 3000,
+      "madori": "3DK",
+      "area": 52.0,
+      "floor": 4
+    },
+    "000247502": {
+      "danchi_id": "20_1580",
+      "name": "2-4-7号棟502号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1580_room.html?JKSS=000247502",
+      "rent": 58100,
+      "commonfee": 3000,
+      "madori": "3DK",
+      "area": 50.0,
+      "floor": 5
+    },
+    "001020401": {
+      "danchi_id": "20_4110",
+      "name": "1-2号棟401号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4110_room.html?JKSS=001020401",
+      "rent": 104800,
+      "commonfee": 4800,
+      "madori": "3DK",
+      "area": 62.0,
+      "floor": 4
+    },
+    "000090408": {
       "danchi_id": "20_1870",
-      "name": "1-3-3号棟204号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=103030204",
+      "name": "9号棟408号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=000090408",
+      "rent": 64400,
+      "commonfee": 4750,
+      "madori": "2LDK",
+      "area": 56.0,
+      "floor": 4
+    },
+    "103030312": {
+      "danchi_id": "20_1870",
+      "name": "1-3-3号棟312号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=103030312",
       "rent": 67800,
       "commonfee": 4750,
       "madori": "2LDK",
       "area": 56.0,
-      "floor": 2
+      "floor": 3
     },
-    "502030106": {
-      "danchi_id": "20_2690",
-      "name": "5-2-3号棟106号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2690_room.html?JKSS=502030106",
-      "rent": 71600,
-      "commonfee": 3900,
-      "madori": "3DK",
-      "area": 61.0,
-      "floor": 1
-    },
-    "502030206": {
-      "danchi_id": "20_2690",
-      "name": "5-2-3号棟206号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2690_room.html?JKSS=502030206",
-      "rent": 73300,
-      "commonfee": 3900,
-      "madori": "3DK",
-      "area": 61.0,
-      "floor": 2
-    },
-    "510040414": {
-      "danchi_id": "20_4190",
-      "name": "4号棟414号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4190_room.html?JKSS=510040414",
-      "rent": 89200,
-      "commonfee": 3000,
+    "105040804": {
+      "danchi_id": "20_1870",
+      "name": "1-5-4号棟804号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=105040804",
+      "rent": 76500,
+      "commonfee": 5350,
       "madori": "2LDK",
-      "area": 61.0,
+      "area": 59.0,
+      "floor": 8
+    },
+    "206040401": {
+      "danchi_id": "20_1870",
+      "name": "2-6-4号棟401号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1870_room.html?JKSS=206040401",
+      "rent": 55800,
+      "commonfee": 4750,
+      "madori": "2DK",
+      "area": 45.0,
       "floor": 4
     },
-    "510090404": {
-      "danchi_id": "20_4190",
-      "name": "9号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4190_room.html?JKSS=510090404",
-      "rent": 94800,
-      "commonfee": 3000,
+    "305010406": {
+      "danchi_id": "20_2060",
+      "name": "3-5-1号棟406号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2060_room.html?JKSS=305010406",
+      "rent": 0,
+      "commonfee": 5800,
+      "madori": "2LDK",
+      "area": 68.0,
+      "floor": 4
+    },
+    "305010804": {
+      "danchi_id": "20_2060",
+      "name": "3-5-1号棟804号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2060_room.html?JKSS=305010804",
+      "rent": 101800,
+      "commonfee": 5800,
       "madori": "3DK",
-      "area": 66.0,
+      "area": 68.0,
+      "floor": 8
+    },
+    "030313303": {
+      "danchi_id": "20_2070",
+      "name": "3-3-13号棟303号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030313303",
+      "rent": 78800,
+      "commonfee": 3550,
+      "madori": "3DK",
+      "area": 56.0,
+      "floor": 3
+    },
+    "030313402": {
+      "danchi_id": "20_2070",
+      "name": "3-3-13号棟402号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=030313402",
+      "rent": 75500,
+      "commonfee": 3550,
+      "madori": "3DK",
+      "area": 56.0,
       "floor": 4
     },
-    "000040502": {
-      "danchi_id": "20_4840",
-      "name": "4号棟502号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4840_room.html?JKSS=000040502",
-      "rent": 104700,
-      "commonfee": 3900,
-      "madori": "3LDK",
+    "040212302": {
+      "danchi_id": "20_2070",
+      "name": "4-2-12号棟302号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040212302",
+      "rent": 78800,
+      "commonfee": 3550,
+      "madori": "3DK",
+      "area": 56.0,
+      "floor": 3
+    },
+    "040225305": {
+      "danchi_id": "20_2070",
+      "name": "4-2-25号棟305号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2070_room.html?JKSS=040225305",
+      "rent": 70900,
+      "commonfee": 3550,
+      "madori": "2LDK",
+      "area": 56.0,
+      "floor": 3
+    },
+    "402020802": {
+      "danchi_id": "20_2710",
+      "name": "4-2-2号棟802号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=402020802",
+      "rent": 73600,
+      "commonfee": 4800,
+      "madori": "2DK",
+      "area": 55.0,
+      "floor": 8
+    },
+    "602020601": {
+      "danchi_id": "20_2710",
+      "name": "6-2-2号棟601号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=602020601",
+      "rent": 0,
+      "commonfee": 4800,
+      "madori": "3DK",
+      "area": 59.0,
+      "floor": 6
+    },
+    "603020504": {
+      "danchi_id": "20_2710",
+      "name": "6-3-2号棟504号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2710_room.html?JKSS=603020504",
+      "rent": 81600,
+      "commonfee": 4800,
+      "madori": "3DK",
       "area": 67.0,
       "floor": 5
     },
-    "000030905": {
-      "danchi_id": "20_5290",
-      "name": "3号棟905号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5290_room.html?JKSS=000030905",
-      "rent": 100300,
-      "commonfee": 5400,
-      "madori": "2LDK",
-      "area": 64.0,
-      "floor": 9
-    },
-    "000040304": {
-      "danchi_id": "20_2270",
-      "name": "4号棟304号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000040304",
-      "rent": 62200,
-      "commonfee": 3500,
+    "000020403": {
+      "danchi_id": "20_4070",
+      "name": "2号棟403号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4070_room.html?JKSS=000020403",
+      "rent": 90500,
+      "commonfee": 3400,
       "madori": "3DK",
-      "area": 52.0,
-      "floor": 3
+      "area": 61.0,
+      "floor": 4
     },
-    "000060506": {
+    "000060505": {
       "danchi_id": "20_2270",
-      "name": "6号棟506号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000060506",
+      "name": "6号棟505号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000060505",
       "rent": 57900,
       "commonfee": 3500,
       "madori": "3DK",
       "area": 52.0,
       "floor": 5
     },
-    "000100404": {
+    "000160401": {
       "danchi_id": "20_2270",
-      "name": "10号棟404号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000100404",
-      "rent": 53500,
-      "commonfee": 3500,
-      "madori": "1LDK",
-      "area": 41.0,
-      "floor": 4
-    },
-    "000120504": {
-      "danchi_id": "20_2270",
-      "name": "12号棟504号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000120504",
-      "rent": 0,
+      "name": "16号棟401号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2270_room.html?JKSS=000160401",
+      "rent": 60300,
       "commonfee": 3500,
       "madori": "3DK",
-      "area": 52.0,
-      "floor": 5
-    },
-    "000040102": {
-      "danchi_id": "20_4900",
-      "name": "4号棟102号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4900_room.html?JKSS=000040102",
-      "rent": 106200,
-      "commonfee": 4180,
-      "madori": "2DK",
-      "area": 45.0,
-      "floor": 1
-    },
-    "000020214": {
-      "danchi_id": "20_5210",
-      "name": "2号棟214号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5210_room.html?JKSS=000020214",
-      "rent": 109500,
-      "commonfee": 3300,
-      "madori": "1DK",
-      "area": 45.0,
-      "floor": 2
-    },
-    "000720409": {
-      "danchi_id": "20_5490",
-      "name": "72号棟409号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5490_room.html?JKSS=000720409",
-      "rent": 0,
-      "commonfee": 6200,
-      "madori": "1LDK",
       "area": 52.0,
       "floor": 4
     }
