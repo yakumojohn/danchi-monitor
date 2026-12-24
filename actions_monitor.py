@@ -361,21 +361,28 @@ def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store
         # Detail-only changes (rent, common fee, area, layout, floor, etc.)
         # are intentionally ignored; keep monitoring lifecycle events only.
 
-    # Require two consecutive complete scans missing a room before declaring it
-    # unavailable. Keep its record so a later return can be reported as restored.
+    # Track missing rooms across runs. The active-room snapshot drops a room
+    # after its first miss, so also carry forward IDs in the unavailable map.
+    # Notify only after two consecutive complete scans omit the same room.
     unavailable = dict(previous.get("unavailable") or {})
-    for room_id, old in old_rooms.items():
-        if room_id in current:
-            unavailable.pop(room_id, None)
-            continue
-        state = unavailable.get(room_id, {"misses": 0, "record": old})
-        state["misses"] = int(state.get("misses", 0)) + 1
-        state["record"] = old
+    missing_ids = (set(old_rooms) | set(unavailable)) - set(current)
+    for room_id in missing_ids:
+        prior = unavailable.get(room_id, {})
+        old_record = old_rooms.get(room_id) or prior.get("record", {})
+        state = dict(prior)
+        state["misses"] = int(prior.get("misses", 0)) + 1
+        state["record"] = old_record
         if state["misses"] >= 2 and not state.get("notified"):
-            events.append(("unavailable", old, None, []))
+            events.append(("unavailable", old_record, None, []))
             state["notified"] = True
             unavailable_count += 1
         unavailable[room_id] = state
+
+    # Rooms that reappear are reported as restored, then removed from the
+    # unavailable tracker. New rooms are handled in the loop above.
+    for room_id in list(unavailable):
+        if room_id in current:
+            unavailable.pop(room_id, None)
 
     # Notify before committing. If Discord fails, preserve the previous snapshot
     # so the same event will be retried next scheduled run.
