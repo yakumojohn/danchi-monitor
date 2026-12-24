@@ -299,7 +299,7 @@ def _field_changes(before, after):
 
 
 def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store=None):
-    """Full inventory diff. Snapshot is saved only after all 23 ward scans and notices succeed."""
+    """Monitor new/restored/unavailable listings; ignore detail-only changes."""
     if notify_fn is None:
         notify_fn = notify.notify_room_event
     if store is None:
@@ -358,10 +358,8 @@ def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store
             events.append((event, info, None, []))
             new_count += 1
             continue
-        changes = _field_changes(old, info)
-        if changes:
-            events.append(("updated", info, old, changes))
-            updated_count += 1
+        # Detail-only changes (rent, common fee, area, layout, floor, etc.)
+        # are intentionally ignored; keep monitoring lifecycle events only.
 
     # Require two consecutive complete scans missing a room before declaring it
     # unavailable. Keep its record so a later return can be reported as restored.
