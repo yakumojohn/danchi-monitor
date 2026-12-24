@@ -1,10 +1,28 @@
+# Tokyo 23 wards only. These are UR city/ward (skcs) codes, not management-center codes.
 areas:
-- '01'
-- '02'
-- '03'
-- '04'
-- '05'
-- '06'
+- '101' # 千代田区
+- '102' # 中央区
+- '103' # 港区
+- '104' # 新宿区
+- '105' # 文京区
+- '106' # 台東区
+- '107' # 墨田区
+- '108' # 江東区
+- '109' # 品川区
+- '110' # 目黒区
+- '111' # 大田区
+- '112' # 世田谷区
+- '113' # 渋谷区
+- '114' # 中野区
+- '115' # 杉並区
+- '116' # 豊島区
+- '117' # 北区
+- '118' # 荒川区
+- '119' # 板橋区
+- '120' # 練馬区
+- '121' # 足立区
+- '122' # 葛飾区
+- '123' # 江戸川区
 baseline:
   area: 43
   commute: 30
@@ -28,15 +46,12 @@ http:
   user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
     like Gecko) Chrome/126.0 Safari/537.36
 precise:
-  area_min: 40
-  elevator_min_floor: 3
-  renovated_keywords:
-  - リフォーム
-  - リノベーション
-  - リフォーム済み
-  rent_max: 100000
-  walk_ideal: 10
-  walk_max: 15
+  area_min: 0
+  elevator_min_floor: 999
+  renovated_keywords: []
+  rent_max: 999999999
+  walk_ideal: 999
+  walk_max: 999
 prefectures:
 - tokyo
 push_threshold: 0
@@ -45,14 +60,14 @@ schedule:
   day_interval_min: 10
   night_interval_min: 60
 weights:
-  area: 15
-  commute: 30
-  floor: 5
-  rent: 20
-  room_type: 5
-  tokyo: 5
-  walk: 20
+  area: 0
+  commute: 0
+  floor: 0
+  rent: 0
+  room_type: 0
+  tokyo: 0
+  walk: 0
 wide_filter:
-  area_min: 35
-  rent_max: 110000
-  walk_max: 15
+  area_min: 0
+  rent_max: 999999999
+  walk_max: 999
