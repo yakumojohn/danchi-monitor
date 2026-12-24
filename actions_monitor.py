@@ -248,16 +248,156 @@ def _commit_snapshot(path, room_count):
     return True
 
 
+
+# ---- All-change monitor: no score/rent/area/layout/floor/commute filtering ----
+
+def _room_record(room, danchi):
+    """Stable, JSON-serializable record of every material listing field."""
+    return {
+        "room_id": str(room.room_id),
+        "danchi_id": str(room.danchi_id),
+        "danchi_name": str(room.danchi_name or ""),
+        "name": str(room.name or ""),
+        "url": str(room.url or ""),
+        "rent": int(room.rent or 0),
+        "commonfee": int(room.commonfee or 0),
+        "madori": str(room.madori or ""),
+        "area": float(room.area or 0),
+        "floor": int(room.floor or 0),
+        "total_floors": int(room.total_floors or 0),
+        "walk_min": int(room.walk_min or 0),
+        "station_name": str(danchi.station_name or ""),
+        "address": str(room.skcs or ""),
+        "prefecture": str(room.prefecture or ""),
+    }
+
+
+def _field_changes(before, after):
+    labels = {
+        "danchi_name": "团地名称", "name": "房间名称", "rent": "租金",
+        "commonfee": "管理费", "madori": "户型", "area": "面积",
+        "floor": "楼层", "total_floors": "总楼层", "walk_min": "车站步行",
+        "station_name": "最近车站", "address": "地址", "url": "房源链接",
+    }
+    ignored = {"room_id", "danchi_id", "prefecture"}
+    changes = []
+    for key in sorted(set(before) | set(after)):
+        if key in ignored:
+            continue
+        old, new = before.get(key), after.get(key)
+        if old != new:
+            changes.append({"field": key, "label": labels.get(key, key),
+                            "before": old, "after": new})
+    return changes
+
+
+def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store=None):
+    """Full inventory diff. Snapshot is saved only after all 23 ward scans and notices succeed."""
+    if notify_fn is None:
+        notify_fn = notify.notify_room_event
+    if store is None:
+        store = FileStore(snapshot_path)
+    webhook = getattr(getattr(cfg, "discord", None), "webhook_url", "")
+    previous = _normalize_snapshot(store.load()) or _empty_snapshot()
+    old_rooms = previous["rooms"]
+    table = _load_table(api, cfg, previous)
+    cond = build_cond(cfg.destination.station_cd, table,
+                      cfg.destination.commute_max_min, cfg.destination.change_max)
+
+    current = {}
+    # An exception from any ward aborts the entire scan. We must never interpret
+    # a partial API response as 23-ward removals.
+    for area in cfg.areas:
+        danchi_list = api.get_danchi_list(area, "", None, "tokyo")
+        for item in danchi_list:
+            danchi = M.parse_danchi(item, "tokyo")
+            danchi.has_elevator = False
+            danchi.commute_min = 0
+            room_list = api.get_room_list(danchi.danchi_id, "", None, "tokyo")
+            for raw in room_list:
+                room = M.parse_room(raw, danchi)
+                rec = _room_record(room, danchi)
+                # Preserve additional fields returned by UR (e.g. special rent,
+                # application state, vacancy notes) for meaningful diff detection.
+                rec["source"] = raw
+                current[room.room_id] = rec
+
+    # If a previously populated inventory suddenly becomes empty, treat it as
+    # an incomplete/invalid response rather than mass delisting.
+    if old_rooms and not current:
+        raise RuntimeError("All 23 wards returned zero rooms; refusing to infer removals")
+
+    # First successful scan creates a silent baseline.
+    if not old_rooms:
+        baseline = deepcopy(previous)
+        baseline["rooms"] = current
+        store.save(baseline)
+        return {"total": len(current), "new": 0, "updated": 0,
+                "unavailable": 0, "changed": bool(current), "baseline": True}
+
+    events = []
+    unavailable_count = 0
+    updated_count = 0
+    new_count = 0
+
+    for room_id, info in current.items():
+        old = old_rooms.get(room_id)
+        if old is None:
+            event = "restored" if room_id in previous.get("unavailable", {}) else "new"
+            events.append((event, info, None, []))
+            new_count += 1
+            continue
+        changes = _field_changes(old, info)
+        if changes:
+            events.append(("updated", info, old, changes))
+            updated_count += 1
+
+    # Require two consecutive complete scans missing a room before declaring it
+    # unavailable. Keep its record so a later return can be reported as restored.
+    unavailable = dict(previous.get("unavailable") or {})
+    for room_id, old in old_rooms.items():
+        if room_id in current:
+            unavailable.pop(room_id, None)
+            continue
+        state = unavailable.get(room_id, {"misses": 0, "record": old})
+        state["misses"] = int(state.get("misses", 0)) + 1
+        state["record"] = old
+        if state["misses"] >= 2 and not state.get("notified"):
+            events.append(("unavailable", old, None, []))
+            state["notified"] = True
+            unavailable_count += 1
+        unavailable[room_id] = state
+
+    # Notify before committing. If Discord fails, preserve the previous snapshot
+    # so the same event will be retried next scheduled run.
+    for event_type, info, old, changes in events:
+        if not notify_fn(webhook, event_type, info, old, changes):
+            raise RuntimeError(f"Discord notification failed for {event_type}: {info.get('room_id')}")
+
+    next_snapshot = deepcopy(previous)
+    next_snapshot["rooms"] = current
+    next_snapshot["unavailable"] = unavailable
+    next_snapshot["table"] = table
+    store.save(next_snapshot)
+    return {
+        "total": len(current), "new": new_count, "updated": updated_count,
+        "unavailable": unavailable_count, "changed": bool(events),
+        "baseline": False,
+    }
+
 def main():
     cfg = load_config("config.actions.yaml")
     webhook = getattr(getattr(cfg, "discord", None), "webhook_url", "")
-    if os.environ.get("GITHUB_TOKEN") and not webhook:
+    if not webhook:
         print("ERROR: DANCHI_DISCORD_WEBHOOK secret 未设置, 通知无法发出", file=sys.stderr)
         return 2
     api = UrApi(cfg.http.user_agent, cfg.http.timeout, cfg.http.retry_max, cfg.http.backoff_base_sec)
-    stat = run(cfg, api)
-    print(f"total={stat['total']} new={stat['new']} pushed={stat['pushed']} changed={stat['changed']}",
-          flush=True)
+    stat = run_all_changes(cfg, api)
+    print(
+        f"total={stat['total']} new={stat['new']} updated={stat['updated']} "
+        f"unavailable={stat['unavailable']} changed={stat['changed']} baseline={stat['baseline']}",
+        flush=True,
+    )
     if stat["changed"] and not _commit_snapshot(SNAPSHOT_PATH, stat["total"]):
         print("ERROR: 快照 commit/push 失败(见上方 [commit] 输出)", file=sys.stderr)
         return 3
