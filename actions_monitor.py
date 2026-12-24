@@ -327,10 +327,14 @@ def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store
     if old_rooms and not current:
         raise RuntimeError("All 23 wards returned zero rooms; refusing to infer removals")
 
-    # First successful scan creates a silent baseline.
-    if not old_rooms:
+    # Scope changed from the former Tokyo-metro-area monitor to Tokyo 23 wards.
+    # Establish a fresh silent baseline so suburban listings in the old snapshot
+    # are not misreported as delisted.
+    if previous.get("scope") != "tokyo_23_wards" or not old_rooms:
         baseline = deepcopy(previous)
+        baseline["scope"] = "tokyo_23_wards"
         baseline["rooms"] = current
+        baseline["unavailable"] = {}
         store.save(baseline)
         return {"total": len(current), "new": 0, "updated": 0,
                 "unavailable": 0, "changed": bool(current), "baseline": True}
