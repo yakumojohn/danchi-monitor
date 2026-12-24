@@ -222,10 +222,21 @@ def _commit_snapshot(path, room_count):
     if not os.environ.get("GITHUB_TOKEN"):
         return False
     branch = os.environ.get("GITHUB_REF_NAME") or "main"   # Actions 是 detached HEAD, 先回分支再 push
+    # Keep the freshly generated snapshot aside, fast-forward to the latest
+    # remote branch (which may contain a concurrent monitor snapshot commit),
+    # then restore only our snapshot file. This avoids rebasing two competing
+    # snapshots of the same JSON file and preserves code/config commits.
+    temp_snapshot = "/tmp/danchi-monitor-snapshot.json"
+    r = subprocess.run(["cp", path, temp_snapshot], capture_output=True, text=True)
+    if r.returncode != 0:
+        print(f"[commit] FAIL snapshot backup: {r.stderr.strip()}", file=sys.stderr)
+        return False
     for cmd in (
         ["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"],
         ["git", "config", "user.name", "github-actions[bot]"],
-        ["git", "checkout", "-B", branch],
+        ["git", "fetch", "origin", branch],
+        ["git", "checkout", "-B", branch, f"origin/{branch}"],
+        ["cp", temp_snapshot, path],
         ["git", "add", path],
     ):
         r = subprocess.run(cmd, capture_output=True, text=True)
@@ -236,10 +247,6 @@ def _commit_snapshot(path, room_count):
                        capture_output=True, text=True)
     if r.returncode != 0:
         print(f"[commit] FAIL commit: {r.stderr.strip()}", file=sys.stderr)
-        return False
-    r = subprocess.run(["git", "pull", "--rebase", "origin", branch], capture_output=True, text=True)
-    if r.returncode != 0:
-        print(f"[commit] FAIL pull --rebase: {r.stderr.strip()}", file=sys.stderr)
         return False
     p = subprocess.run(["git", "push", "origin", branch], capture_output=True, text=True)
     if p.returncode != 0:
