@@ -1,6 +1,14 @@
 name: danchi-monitor
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'actions_monitor.py'
+      - 'ur_api.py'
+      - 'config.actions.yaml'
+      - 'notify.py'
+      - '.github/workflows/monitor.yml'
   schedule:
     - cron: '25,30,35,40,45 1,3,5,7,9 * * *'   # UTC=JST 10:25-18:45 偶数小时密集(5分)
     - cron: '7 0,2,4,6,8,10,11,23 * * *'        # UTC=JST 8:07-20:07 每小时兜底(避开密集偶数小时, 夜间不跑)
