@@ -10,10 +10,12 @@ from urllib.error import HTTPError
 log = logging.getLogger("ur_api")
 
 API_BASE = "https://chintai.r6.ur-net.go.jp/chintai/api/"
-_DANCHI_ID_RE = re.compile(r"^\d+_\d+$")
+_DANCHI_ID_RE = re.compile(r"^\\d+_\\d+$")
+
 
 class RateLimitedError(Exception):
     pass
+
 
 class UrApi:
     def __init__(self, user_agent, timeout=30, retry_max=3, backoff_base_sec=2):
@@ -21,13 +23,11 @@ class UrApi:
         self.timeout = timeout
         self.retry_max = retry_max
         self.backoff_base_sec = backoff_base_sec
+        # Filled by get_danchi_list(): the area endpoint already includes vacancy rooms.
+        self._rooms_by_danchi = {}
 
     def _request(self, req: urllib.request.Request) -> bytes:
-        """发送请求并统一处理可重试错误。
-
-        GET 和 POST 使用相同的退避策略，避免两条实现逐渐产生行为差异。
-        ``retry_max`` 表示最多尝试次数，而不是重试次数。
-        """
+        """Send a request with bounded retries and exponential backoff."""
         for attempt in range(self.retry_max):
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as r:
@@ -69,52 +69,115 @@ class UrApi:
 
     def suggest_station(self, name: str, block: str = "kanto") -> list:
         import json
-        return json.loads(self._post("station/suggest/", {"search_value": name, "block": block}).decode("utf-8"))
+        return json.loads(self._post(
+            "station/suggest/", {"search_value": name, "block": block}
+        ).decode("utf-8"))
 
     def get_cost_time_xml(self, station_cd: str) -> bytes:
-        url = f"https://www.ur-net.go.jp/chintai/common/xml/cost-time/cost-time_{int(station_cd):08d}.xml"
+        url = (
+            "https://www.ur-net.go.jp/chintai/common/xml/cost-time/"
+            f"cost-time_{int(station_cd):08d}.xml"
+        )
         return self._get(url)
 
-    def get_danchi_list(self, area: str, station_condition: str, wide, prefecture: str) -> list:
-        import json
-        station_cd1 = station_condition.split(",")[0] if station_condition else ""
-        params = {
-            "block": "kanto", "tdfk": "13", "vacancy": "1",
-            "area": area,
-            "leadtimeCount": "1",
-            "station_cd1": station_cd1, "station_cost1": "60", "station_change1": "2",
-            "station_condition": station_condition,
-        }
-        # 宽筛参数：用实测正确的名称（rent_high / walk / floorspace_low）。
-        # 这些是"尽力而为"的体积缩减，服务端可能忽略；精确判定永远在本地 score.py，
-        # 因此即使宽筛无效也不会漏房，只是多抓几条。
-        if wide:
-            params["rent_high"] = str(wide.rent_max)
-            params["walk"] = str(wide.walk_max)
-            params["floorspace_low"] = str(wide.area_min)
-        raw = self._post("bukken/search/list_bukken/", params)
-        return json.loads(raw.decode("utf-8")) if raw.strip() else []
+    @staticmethod
+    def _normalize_area_property(item: dict) -> dict:
+        """Convert UR's area-search response into the project's existing model shape."""
+        shisya = str(item.get("shisya") or "")
+        danchi = str(item.get("danchi") or "")
+        shikibetu = str(item.get("shikibetu") or "0")
+        if not (shisya and danchi):
+            raise ValueError(f"UR area result missing property identifiers: {item!r}")
 
-    def get_room_list(self, danchi_id: str, station_condition: str, wide, prefecture: str) -> list:
-        import json
-        station_cd1 = station_condition.split(",")[0] if station_condition else ""
-        params = {
-            "block": "kanto", "tdfk": "13", "area": "", "vacancy": "1",
-            "leadtimeCount": "1",
-            "station_cd1": station_cd1, "station_cost1": "60", "station_change1": "2",
-            "station_condition": station_condition,
-            "mode": "init", "id": danchi_id,
+        danchi_id = f"{shisya}_{danchi}{shikibetu}"
+        normalized_rooms = []
+        for room in item.get("room") or []:
+            room_id = str(room.get("id") or "")
+            if not room_id:
+                continue
+            room_url = room.get("roomDetailLink") or room.get("urlDetail") or ""
+            if not room_url:
+                room_url = (
+                    f"/chintai/kanto/tokyo/{danchi_id}_room.html?JKSS={room_id}"
+                )
+            room_name = " ".join(
+                part for part in (
+                    str(room.get("roomNmMain") or "").strip(),
+                    str(room.get("roomNmSub") or "").strip(),
+                ) if part
+            )
+            normalized_rooms.append({
+                "id": room_id,
+                "name": room_name,
+                "rent": room.get("rent") or room.get("rent_normal") or "",
+                "commonfee": room.get("commonfee") or "",
+                "type": room.get("type") or "",
+                "floorspace": room.get("floorspace") or "",
+                "floor": room.get("floor") or "",
+                "urlDetail": room_url,
+            })
+
+        return {
+            "id": danchi_id,
+            "name": item.get("danchiNm") or "",
+            "skcs": item.get("place") or "",
+            "roomCount": len(normalized_rooms),
+            "access": item.get("traffic") or "",
+            "_rooms": normalized_rooms,
         }
-        if wide:
-            params["rent_high"] = str(wide.rent_max)
-            params["walk"] = str(wide.walk_max)
-            params["floorspace_low"] = str(wide.area_min)
-        raw = self._post("room/list/", params)
-        return json.loads(raw.decode("utf-8")) if raw.strip() else []
+
+    def get_danchi_list(self, area: str, station_condition: str = "", wide=None,
+                        prefecture: str = "tokyo") -> list:
+        """Fetch every property with vacant rooms for one Tokyo ward (UR skcs code).
+
+        Uses the same area endpoint as UR's ward pages. No rent, size, layout,
+        walking-time or station/commute filters are sent.
+        """
+        import json
+
+        results = []
+        page_index = 0
+        page_size = 100
+        while True:
+            params = {
+                "mode": "area",
+                "skcs": str(area),
+                "block": "kanto",
+                "tdfk": "13",
+                "rireki_tdfk": "13",
+                "orderByField": "0",
+                "pageSize": str(page_size),
+                "pageIndex": str(page_index),
+                "shisya": "",
+                "danchi": "",
+                "shikibetu": "",
+                "pageIndexRoom": "0",
+                "sp": "",
+            }
+            raw = self._post("bukken/result/bukken_result/", params)
+            payload = json.loads(raw.decode("utf-8"))
+            if not isinstance(payload, list):
+                raise ValueError(
+                    f"Unexpected UR area response for skcs={area}: "
+                    f"{type(payload).__name__}"
+                )
+            for item in payload:
+                normalized = self._normalize_area_property(item)
+                self._rooms_by_danchi[normalized["id"]] = normalized.pop("_rooms")
+                results.append(normalized)
+            if len(payload) < page_size:
+                break
+            page_index += 1
+            if page_index >= 20:
+                raise RuntimeError(f"UR area pagination safety limit reached: skcs={area}")
+        return results
+
+    def get_room_list(self, danchi_id: str, station_condition: str = "", wide=None,
+                      prefecture: str = "tokyo") -> list:
+        """Return the vacancy rooms embedded in the last area-search response."""
+        return list(self._rooms_by_danchi.get(danchi_id, []))
 
     def _split_danchi_id(self, danchi_id: str):
-        """UR 团地 id 形如 XX_YYYY（如 20_2600）。非法/长度异常时记 warning 并返回 None，
-        避免每轮轮询 IndexError 静默跳过该团地。"""
         if not _DANCHI_ID_RE.match(danchi_id or ""):
             log.warning("非法 danchi_id，跳过详情获取: %r", danchi_id)
             return None
@@ -130,19 +193,24 @@ class UrApi:
         if parts is None:
             return {}
         shisya, danchi, shikibetu = parts
-        params = {"id": room_id, "shisya": shisya, "danchi": danchi, "shikibetu": shikibetu, "sp": ""}
+        params = {
+            "id": room_id, "shisya": shisya, "danchi": danchi,
+            "shikibetu": shikibetu, "sp": "",
+        }
         raw = self._post("bukken/detail/detail_room/", params)
         data = json.loads(raw.decode("utf-8"))
         return data[0] if data else {}
 
     def get_danchi_detail(self, danchi_id: str) -> dict:
-        """团地级详情。电梯等设施在此层（room 详情不含电梯）。已实测。"""
         import json
         parts = self._split_danchi_id(danchi_id)
         if parts is None:
             return {}
         shisya, danchi, shikibetu = parts
-        params = {"id": danchi_id, "shisya": shisya, "danchi": danchi, "shikibetu": shikibetu, "sp": ""}
+        params = {
+            "id": danchi_id, "shisya": shisya, "danchi": danchi,
+            "shikibetu": shikibetu, "sp": "",
+        }
         raw = self._post("bukken/detail/detail_bukken_bukken/", params)
         data = json.loads(raw.decode("utf-8"))
         return data[0] if data else {}
