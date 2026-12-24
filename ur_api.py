@@ -115,6 +115,7 @@ class UrApi:
                 "floorspace": room.get("floorspace") or "",
                 "floor": room.get("floor") or "",
                 "urlDetail": room_url,
+                "_source": dict(room),
             })
 
         return {
