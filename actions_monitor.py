@@ -326,7 +326,7 @@ def run_all_changes(cfg, api, snapshot_path=SNAPSHOT_PATH, notify_fn=None, store
                 rec = _room_record(room, danchi)
                 # Preserve additional fields returned by UR (e.g. special rent,
                 # application state, vacancy notes) for meaningful diff detection.
-                rec["source"] = raw
+                rec["source"] = raw.get("_source", raw)
                 current[room.room_id] = rec
 
     # If a previously populated inventory suddenly becomes empty, treat it as
