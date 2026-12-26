@@ -4773,7 +4773,7 @@
   },
   "unavailable": {
     "000012206": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000012206",
         "danchi_id": "20_1300",
@@ -4804,7 +4804,7 @@
       "notified": true
     },
     "000012305": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000012305",
         "danchi_id": "20_1310",
@@ -4835,7 +4835,7 @@
       "notified": true
     },
     "708012507": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "708012507",
         "danchi_id": "20_3690",
@@ -4866,7 +4866,7 @@
       "notified": true
     },
     "000002003": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000002003",
         "danchi_id": "20_7090",
@@ -4897,7 +4897,7 @@
       "notified": true
     },
     "000010906": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000010906",
         "danchi_id": "20_3500",
@@ -4928,7 +4928,7 @@
       "notified": true
     },
     "000060404": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000060404",
         "danchi_id": "20_5250",
@@ -4986,10 +4986,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000040307": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000040307",
         "danchi_id": "20_3200",
@@ -5053,10 +5054,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000010536": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000010536",
         "danchi_id": "20_1780",
@@ -5114,10 +5116,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "228040520": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "228040520",
         "danchi_id": "20_2250",
@@ -5181,10 +5184,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000004808": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000004808",
         "danchi_id": "20_7100",
@@ -5242,10 +5246,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000180103": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000180103",
         "danchi_id": "20_6710",
@@ -5303,7 +5308,8 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     }
   },
   "scope": "tokyo_23_wards"
