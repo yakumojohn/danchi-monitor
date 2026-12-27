@@ -3727,122 +3727,6 @@
         "feature": null
       }
     },
-    "000001601": {
-      "room_id": "000001601",
-      "danchi_id": "20_5180",
-      "danchi_name": "恵比寿ビュータワー",
-      "name": "1601号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-      "rent": 438000,
-      "commonfee": 4500,
-      "madori": "3LDK",
-      "area": 73.0,
-      "floor": 16,
-      "total_floors": 0,
-      "walk_min": 9,
-      "station_name": "恵比寿",
-      "address": "目黒区三田1-4-4",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "518",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-        "roomNmMain": "",
-        "roomNmSub": "1601号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "2",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000001601",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_518/20_518_0-00-0000_T2bp_RA_01_00016_s.gif",
-        "rent": "438,000円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,500円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "3LDK",
-        "floorspace": "73&#13217;",
-        "floor": "16階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "000001814": {
-      "room_id": "000001814",
-      "danchi_id": "20_5180",
-      "danchi_name": "恵比寿ビュータワー",
-      "name": "1814号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001814",
-      "rent": 289300,
-      "commonfee": 4500,
-      "madori": "1LDK",
-      "area": 49.0,
-      "floor": 18,
-      "total_floors": 0,
-      "walk_min": 9,
-      "station_name": "恵比寿",
-      "address": "目黒区三田1-4-4",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "518",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001814",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001814",
-        "roomNmMain": "",
-        "roomNmSub": "1814号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "2",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000001814",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20518/0000000/G2b/RA/Image/20_518_0-00-0000_G2b_RA_01_00018.gif",
-        "rent": "289,300円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,500円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1LDK",
-        "floorspace": "49&#13217;",
-        "floor": "18階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
     "000000701": {
       "room_id": "000000701",
       "danchi_id": "20_6480",
@@ -4769,11 +4653,127 @@
         "urlDetail_sp": null,
         "feature": null
       }
+    },
+    "001020605": {
+      "room_id": "001020605",
+      "danchi_id": "20_3620",
+      "danchi_name": "葛西クリーンタウン 清新南ハイツ",
+      "name": "1-2号棟 605号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3620_room.html?JKSS=001020605",
+      "rent": 207700,
+      "commonfee": 5100,
+      "madori": "3LDK",
+      "area": 91.0,
+      "floor": 6,
+      "total_floors": 0,
+      "walk_min": 13,
+      "station_name": "西葛西",
+      "address": "江戸川区清新町1-1",
+      "prefecture": "tokyo",
+      "source": {
+        "shisya": "20",
+        "danchi": "362",
+        "shikibetu": "0",
+        "roomLinkPc": "/chintai/kanto/tokyo/20_3620_room.html?JKSS=001020605",
+        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_3620_room.html?JKSS=001020605",
+        "roomNmMain": "1-2号棟",
+        "roomNmSub": "605号室",
+        "system": [
+          {
+            "制度_IMG": "btn_kinkyo.png",
+            "制度名": "近居割",
+            "制度HTML": "kinkyo"
+          }
+        ],
+        "allCount": "1",
+        "pageIndexRoom": "0",
+        "rowMaxNext": "10",
+        "rowMax": "5",
+        "allRoomUrl": "/chintai/kanto/tokyo/20_3620.html",
+        "design": [],
+        "featureParam": [],
+        "id": "001020605",
+        "year": null,
+        "name": null,
+        "shikikin": null,
+        "requirement": null,
+        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_362/20_362_0-01-0002_A3a_RA_01_00018_s.gif",
+        "rent": "207,700円",
+        "rent_normal": "",
+        "rent_normal_css": " dn",
+        "commonfee": "5,100円",
+        "commonfee_sp": null,
+        "status": null,
+        "type": "3LDK",
+        "floorspace": "91&#13217;",
+        "floor": "6階",
+        "urlDetail": null,
+        "urlDetail_sp": null,
+        "feature": null
+      }
+    },
+    "000010505": {
+      "room_id": "000010505",
+      "danchi_id": "20_3800",
+      "danchi_name": "エステート一之江（エステート松江）",
+      "name": "1号棟 505号室",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+      "rent": 121300,
+      "commonfee": 5000,
+      "madori": "3DK",
+      "area": 67.0,
+      "floor": 5,
+      "total_floors": 0,
+      "walk_min": 14,
+      "station_name": "一之江",
+      "address": "江戸川区松江7-26-1ほか",
+      "prefecture": "tokyo",
+      "source": {
+        "shisya": "20",
+        "danchi": "380",
+        "shikibetu": "0",
+        "roomLinkPc": "/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+        "roomNmMain": "1号棟",
+        "roomNmSub": "505号室",
+        "system": [
+          {
+            "制度_IMG": "btn_kinkyo.png",
+            "制度名": "近居割",
+            "制度HTML": "kinkyo"
+          }
+        ],
+        "allCount": "1",
+        "pageIndexRoom": "0",
+        "rowMaxNext": "10",
+        "rowMax": "5",
+        "allRoomUrl": "/chintai/kanto/tokyo/20_3800.html",
+        "design": [],
+        "featureParam": [],
+        "id": "000010505",
+        "year": null,
+        "name": null,
+        "shikikin": null,
+        "requirement": null,
+        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20380/0000001/E/RA/Image/20_380_0-00-0001_E_RA_01_00008.gif",
+        "rent": "121,300円",
+        "rent_normal": "",
+        "rent_normal_css": " dn",
+        "commonfee": "5,000円",
+        "commonfee_sp": null,
+        "status": null,
+        "type": "3DK",
+        "floorspace": "67&#13217;",
+        "floor": "5階",
+        "urlDetail": null,
+        "urlDetail_sp": null,
+        "feature": null
+      }
     }
   },
   "unavailable": {
     "000012206": {
-      "misses": 3,
+      "misses": 4,
       "record": {
         "room_id": "000012206",
         "danchi_id": "20_1300",
@@ -4804,7 +4804,7 @@
       "notified": true
     },
     "000012305": {
-      "misses": 3,
+      "misses": 4,
       "record": {
         "room_id": "000012305",
         "danchi_id": "20_1310",
@@ -4835,7 +4835,7 @@
       "notified": true
     },
     "708012507": {
-      "misses": 3,
+      "misses": 4,
       "record": {
         "room_id": "708012507",
         "danchi_id": "20_3690",
@@ -4866,7 +4866,7 @@
       "notified": true
     },
     "000002003": {
-      "misses": 3,
+      "misses": 4,
       "record": {
         "room_id": "000002003",
         "danchi_id": "20_7090",
@@ -4897,7 +4897,7 @@
       "notified": true
     },
     "000010906": {
-      "misses": 3,
+      "misses": 4,
       "record": {
         "room_id": "000010906",
         "danchi_id": "20_3500",
@@ -4928,7 +4928,7 @@
       "notified": true
     },
     "000060404": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000060404",
         "danchi_id": "20_5250",
@@ -4990,7 +4990,7 @@
       "notified": true
     },
     "000040307": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000040307",
         "danchi_id": "20_3200",
@@ -5058,7 +5058,7 @@
       "notified": true
     },
     "000010536": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000010536",
         "danchi_id": "20_1780",
@@ -5120,7 +5120,7 @@
       "notified": true
     },
     "228040520": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "228040520",
         "danchi_id": "20_2250",
@@ -5188,7 +5188,7 @@
       "notified": true
     },
     "000004808": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000004808",
         "danchi_id": "20_7100",
@@ -5250,7 +5250,7 @@
       "notified": true
     },
     "000180103": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000180103",
         "danchi_id": "20_6710",
@@ -5310,6 +5310,128 @@
         }
       },
       "notified": true
+    },
+    "000001601": {
+      "misses": 1,
+      "record": {
+        "room_id": "000001601",
+        "danchi_id": "20_5180",
+        "danchi_name": "恵比寿ビュータワー",
+        "name": "1601号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+        "rent": 438000,
+        "commonfee": 4500,
+        "madori": "3LDK",
+        "area": 73.0,
+        "floor": 16,
+        "total_floors": 0,
+        "walk_min": 9,
+        "station_name": "恵比寿",
+        "address": "目黒区三田1-4-4",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "518",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+          "roomNmMain": "",
+          "roomNmSub": "1601号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "2",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000001601",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_518/20_518_0-00-0000_T2bp_RA_01_00016_s.gif",
+          "rent": "438,000円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,500円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "3LDK",
+          "floorspace": "73&#13217;",
+          "floor": "16階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000001814": {
+      "misses": 1,
+      "record": {
+        "room_id": "000001814",
+        "danchi_id": "20_5180",
+        "danchi_name": "恵比寿ビュータワー",
+        "name": "1814号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001814",
+        "rent": 289300,
+        "commonfee": 4500,
+        "madori": "1LDK",
+        "area": 49.0,
+        "floor": 18,
+        "total_floors": 0,
+        "walk_min": 9,
+        "station_name": "恵比寿",
+        "address": "目黒区三田1-4-4",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "518",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001814",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001814",
+          "roomNmMain": "",
+          "roomNmSub": "1814号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "2",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000001814",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20518/0000000/G2b/RA/Image/20_518_0-00-0000_G2b_RA_01_00018.gif",
+          "rent": "289,300円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,500円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1LDK",
+          "floorspace": "49&#13217;",
+          "floor": "18階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
     }
   },
   "scope": "tokyo_23_wards"
