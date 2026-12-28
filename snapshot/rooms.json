@@ -3663,430 +3663,6 @@
     }
   },
   "rooms": {
-    "000001601": {
-      "room_id": "000001601",
-      "danchi_id": "20_5180",
-      "danchi_name": "恵比寿ビュータワー",
-      "name": "1601号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-      "rent": 438000,
-      "commonfee": 4500,
-      "madori": "3LDK",
-      "area": 73.0,
-      "floor": 16,
-      "total_floors": 0,
-      "walk_min": 9,
-      "station_name": "恵比寿",
-      "address": "目黒区三田1-4-4",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "518",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001601",
-        "roomNmMain": "",
-        "roomNmSub": "1601号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000001601",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_518/20_518_0-00-0000_T2bp_RA_01_00016_s.gif",
-        "rent": "438,000円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,500円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "3LDK",
-        "floorspace": "73&#13217;",
-        "floor": "16階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "000000701": {
-      "room_id": "000000701",
-      "danchi_id": "20_6480",
-      "danchi_name": "中目黒ゲートタウンハイツ",
-      "name": "701号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6480_room.html?JKSS=000000701",
-      "rent": 193300,
-      "commonfee": 9800,
-      "madori": "1K",
-      "area": 38.0,
-      "floor": 7,
-      "total_floors": 0,
-      "walk_min": 1,
-      "station_name": "中目黒",
-      "address": "目黒区上目黒2-1-2",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "648",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_6480_room.html?JKSS=000000701",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_6480_room.html?JKSS=000000701",
-        "roomNmMain": "",
-        "roomNmSub": "701号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_6480.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000000701",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20648/0000000/A/RA/Image/20_648_0-00-0000_A_RA_01_00005.gif",
-        "rent": "193,300円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "9,800円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1K",
-        "floorspace": "38&#13217;",
-        "floor": "7階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "000003808": {
-      "room_id": "000003808",
-      "danchi_id": "20_7020",
-      "danchi_name": "ヴァンガードタワー",
-      "name": "3808号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7020_room.html?JKSS=000003808",
-      "rent": 313000,
-      "commonfee": 9200,
-      "madori": "1LDK",
-      "area": 65.0,
-      "floor": 38,
-      "total_floors": 0,
-      "walk_min": 10,
-      "station_name": "池袋",
-      "address": "豊島区東池袋3-21-21",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "702",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_7020_room.html?JKSS=000003808",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_7020_room.html?JKSS=000003808",
-        "roomNmMain": "",
-        "roomNmSub": "3808号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_7020.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000003808",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_702/20_702_0-00-0000_1TA_RA_01_00003_s.gif",
-        "rent": "313,000円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "9,200円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1LDK",
-        "floorspace": "65&#13217;",
-        "floor": "38階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "228041112": {
-      "room_id": "228041112",
-      "danchi_id": "20_2250",
-      "danchi_name": "高島平",
-      "name": "2-28-4号棟 1112号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112",
-      "rent": 69500,
-      "commonfee": 4200,
-      "madori": "1DK",
-      "area": 33.0,
-      "floor": 11,
-      "total_floors": 0,
-      "walk_min": 2,
-      "station_name": "高島平",
-      "address": "板橋区高島平2ほか",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "225",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=228041112",
-        "roomNmMain": "2-28-4号棟",
-        "roomNmSub": "1112号室",
-        "system": [
-          {
-            "制度_IMG": "btn_urlight3.png",
-            "制度名": "URライト（3年定借）",
-            "制度HTML": "urlight3"
-          }
-        ],
-        "allCount": "3",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
-        "design": [
-          {
-            "デザイン_HTML": "renovation",
-            "デザイン_IMG": "logo_renovation.png",
-            "デザイン名": "リノベーション住宅"
-          }
-        ],
-        "featureParam": [],
-        "id": "228041112",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20225/2280004/X2cr/RA/Image/20_225_2-28-0004_X2cr_RA_01_00009.gif",
-        "rent": "69,500円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,200円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1DK",
-        "floorspace": "33&#13217;",
-        "floor": "11階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "233020618": {
-      "room_id": "233020618",
-      "danchi_id": "20_2250",
-      "danchi_name": "高島平",
-      "name": "2-33-2号棟 618号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618",
-      "rent": 74600,
-      "commonfee": 4200,
-      "madori": "1DK",
-      "area": 33.0,
-      "floor": 6,
-      "total_floors": 0,
-      "walk_min": 2,
-      "station_name": "高島平",
-      "address": "板橋区高島平2ほか",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "225",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=233020618",
-        "roomNmMain": "2-33-2号棟",
-        "roomNmSub": "618号室",
-        "system": [
-          {
-            "制度_IMG": "btn_urlight5.png",
-            "制度名": "URライト（5年定借）",
-            "制度HTML": "urlight5"
-          }
-        ],
-        "allCount": "3",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
-        "design": [
-          {
-            "デザイン_HTML": "renovation",
-            "デザイン_IMG": "logo_renovation.png",
-            "デザイン名": "リノベーション住宅"
-          }
-        ],
-        "featureParam": [],
-        "id": "233020618",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_225/20_225_2-33-0002_A5ar_RA_01_00003_s.gif",
-        "rent": "74,600円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,200円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1DK",
-        "floorspace": "33&#13217;",
-        "floor": "6階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "233051011": {
-      "room_id": "233051011",
-      "danchi_id": "20_2250",
-      "danchi_name": "高島平",
-      "name": "2-33-5号棟 1011号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
-      "rent": 94500,
-      "commonfee": 4200,
-      "madori": "2DK",
-      "area": 46.0,
-      "floor": 10,
-      "total_floors": 0,
-      "walk_min": 2,
-      "station_name": "高島平",
-      "address": "板橋区高島平2ほか",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "225",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=233051011",
-        "roomNmMain": "2-33-5号棟",
-        "roomNmSub": "1011号室",
-        "system": [
-          {
-            "制度_IMG": "btn_urlight5.png",
-            "制度名": "URライト（5年定借）",
-            "制度HTML": "urlight5"
-          }
-        ],
-        "allCount": "3",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
-        "design": [
-          {
-            "デザイン_HTML": "renovation",
-            "デザイン_IMG": "logo_renovation.png",
-            "デザイン名": "リノベーション住宅"
-          }
-        ],
-        "featureParam": [],
-        "id": "233051011",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_225/20_225_2-33-0005_C1cr_RA_01_00005_s.gif",
-        "rent": "94,500円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,200円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "2DK",
-        "floorspace": "46&#13217;",
-        "floor": "10階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "000000402": {
-      "room_id": "000000402",
-      "danchi_id": "20_4030",
-      "danchi_name": "グリーンプラザ加賀",
-      "name": "402号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402",
-      "rent": 139400,
-      "commonfee": 4000,
-      "madori": "1LDK",
-      "area": 46.0,
-      "floor": 4,
-      "total_floors": 0,
-      "walk_min": 9,
-      "station_name": "板橋区役所前",
-      "address": "板橋区加賀1-10-14",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "403",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_4030_room.html?JKSS=000000402",
-        "roomNmMain": "",
-        "roomNmSub": "402号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_4030.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000000402",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20403/0000000/A/RA/Image/20_403_0-00-0000_A_RA_01_00007.gif",
-        "rent": "139,400円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "4,000円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "1LDK",
-        "floorspace": "46&#13217;",
-        "floor": "4階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
     "000080204": {
       "room_id": "000080204",
       "danchi_id": "20_5250",
@@ -4144,132 +3720,11 @@
         "urlDetail_sp": null,
         "feature": null
       }
-    },
-    "000321009": {
-      "room_id": "000321009",
-      "danchi_id": "20_7120",
-      "danchi_name": "ハートアイランド新田四番街",
-      "name": "32号棟 1009号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009",
-      "rent": 151800,
-      "commonfee": 6900,
-      "madori": "2LDK",
-      "area": 69.0,
-      "floor": 10,
-      "total_floors": 0,
-      "walk_min": 22,
-      "station_name": "王子神谷",
-      "address": "足立区新田3-35",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "712",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_7120_room.html?JKSS=000321009",
-        "roomNmMain": "32号棟",
-        "roomNmSub": "1009号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          },
-          {
-            "制度_IMG": "btn_kinkyo_wide.png",
-            "制度名": "近居割WIDE",
-            "制度HTML": "kinkyo_wide"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_7120.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000321009",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_712/20_712_0-00-0032_02_RA_01_00001_s.gif",
-        "rent": "151,800円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "6,900円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "2LDK",
-        "floorspace": "69&#13217;",
-        "floor": "10階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
-    },
-    "000010505": {
-      "room_id": "000010505",
-      "danchi_id": "20_3800",
-      "danchi_name": "エステート一之江（エステート松江）",
-      "name": "1号棟 505号室",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
-      "rent": 121300,
-      "commonfee": 5000,
-      "madori": "3DK",
-      "area": 67.0,
-      "floor": 5,
-      "total_floors": 0,
-      "walk_min": 14,
-      "station_name": "一之江",
-      "address": "江戸川区松江7-26-1ほか",
-      "prefecture": "tokyo",
-      "source": {
-        "shisya": "20",
-        "danchi": "380",
-        "shikibetu": "0",
-        "roomLinkPc": "/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
-        "roomLinkSp": "/chintai/sp/kanto/tokyo/20_3800_room.html?JKSS=000010505",
-        "roomNmMain": "1号棟",
-        "roomNmSub": "505号室",
-        "system": [
-          {
-            "制度_IMG": "btn_kinkyo.png",
-            "制度名": "近居割",
-            "制度HTML": "kinkyo"
-          }
-        ],
-        "allCount": "1",
-        "pageIndexRoom": "0",
-        "rowMaxNext": "10",
-        "rowMax": "5",
-        "allRoomUrl": "/chintai/kanto/tokyo/20_3800.html",
-        "design": [],
-        "featureParam": [],
-        "id": "000010505",
-        "year": null,
-        "name": null,
-        "shikikin": null,
-        "requirement": null,
-        "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20380/0000001/E/RA/Image/20_380_0-00-0001_E_RA_01_00008.gif",
-        "rent": "121,300円",
-        "rent_normal": "",
-        "rent_normal_css": " dn",
-        "commonfee": "5,000円",
-        "commonfee_sp": null,
-        "status": null,
-        "type": "3DK",
-        "floorspace": "67&#13217;",
-        "floor": "5階",
-        "urlDetail": null,
-        "urlDetail_sp": null,
-        "feature": null
-      }
     }
   },
   "unavailable": {
     "000012206": {
-      "misses": 9,
+      "misses": 10,
       "record": {
         "room_id": "000012206",
         "danchi_id": "20_1300",
@@ -4300,7 +3755,7 @@
       "notified": true
     },
     "000012305": {
-      "misses": 9,
+      "misses": 10,
       "record": {
         "room_id": "000012305",
         "danchi_id": "20_1310",
@@ -4331,7 +3786,7 @@
       "notified": true
     },
     "708012507": {
-      "misses": 9,
+      "misses": 10,
       "record": {
         "room_id": "708012507",
         "danchi_id": "20_3690",
@@ -4362,7 +3817,7 @@
       "notified": true
     },
     "000002003": {
-      "misses": 9,
+      "misses": 10,
       "record": {
         "room_id": "000002003",
         "danchi_id": "20_7090",
@@ -4393,7 +3848,7 @@
       "notified": true
     },
     "000010906": {
-      "misses": 9,
+      "misses": 10,
       "record": {
         "room_id": "000010906",
         "danchi_id": "20_3500",
@@ -4424,7 +3879,7 @@
       "notified": true
     },
     "000060404": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "000060404",
         "danchi_id": "20_5250",
@@ -4486,7 +3941,7 @@
       "notified": true
     },
     "000040307": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "000040307",
         "danchi_id": "20_3200",
@@ -4554,7 +4009,7 @@
       "notified": true
     },
     "000010536": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "000010536",
         "danchi_id": "20_1780",
@@ -4616,7 +4071,7 @@
       "notified": true
     },
     "228040520": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "228040520",
         "danchi_id": "20_2250",
@@ -4684,7 +4139,7 @@
       "notified": true
     },
     "000004808": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "000004808",
         "danchi_id": "20_7100",
@@ -4746,7 +4201,7 @@
       "notified": true
     },
     "000180103": {
-      "misses": 8,
+      "misses": 9,
       "record": {
         "room_id": "000180103",
         "danchi_id": "20_6710",
@@ -4808,7 +4263,7 @@
       "notified": true
     },
     "000010830": {
-      "misses": 5,
+      "misses": 6,
       "record": {
         "room_id": "000010830",
         "danchi_id": "20_2800",
@@ -4876,7 +4331,7 @@
       "notified": true
     },
     "000000415": {
-      "misses": 5,
+      "misses": 6,
       "record": {
         "room_id": "000000415",
         "danchi_id": "20_3190",
@@ -4943,7 +4398,7 @@
       "notified": true
     },
     "000010614": {
-      "misses": 5,
+      "misses": 6,
       "record": {
         "room_id": "000010614",
         "danchi_id": "20_2810",
@@ -5016,7 +4471,7 @@
       "notified": true
     },
     "001020605": {
-      "misses": 4,
+      "misses": 5,
       "record": {
         "room_id": "001020605",
         "danchi_id": "20_3620",
@@ -5078,7 +4533,7 @@
       "notified": true
     },
     "000070910": {
-      "misses": 4,
+      "misses": 5,
       "record": {
         "room_id": "000070910",
         "danchi_id": "20_1780",
@@ -5146,7 +4601,7 @@
       "notified": true
     },
     "000021211": {
-      "misses": 2,
+      "misses": 3,
       "record": {
         "room_id": "000021211",
         "danchi_id": "20_5690",
@@ -5214,7 +4669,7 @@
       "notified": true
     },
     "000011003": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000011003",
         "danchi_id": "20_2800",
@@ -5278,10 +4733,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "233020318": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "233020318",
         "danchi_id": "20_2250",
@@ -5345,10 +4801,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000001814": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000001814",
         "danchi_id": "20_5180",
@@ -5406,10 +4863,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000050304": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000050304",
         "danchi_id": "20_3070",
@@ -5473,10 +4931,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000000401": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000000401",
         "danchi_id": "20_3730",
@@ -5534,10 +4993,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000061317": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000061317",
         "danchi_id": "20_2670",
@@ -5600,10 +5060,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000004401": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000004401",
         "danchi_id": "20_1600",
@@ -5667,10 +5128,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000001405": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000001405",
         "danchi_id": "20_4010",
@@ -5728,10 +5190,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "626050203": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "626050203",
         "danchi_id": "20_2340",
@@ -5789,10 +5252,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000070708": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000070708",
         "danchi_id": "20_1780",
@@ -5856,10 +5320,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000010532": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000010532",
         "danchi_id": "20_2950",
@@ -5928,10 +5393,11 @@
           "urlDetail_sp": null,
           "feature": null
         }
-      }
+      },
+      "notified": true
     },
     "000050608": {
-      "misses": 1,
+      "misses": 2,
       "record": {
         "room_id": "000050608",
         "danchi_id": "20_1370",
@@ -5991,6 +5457,579 @@
           "type": "1K",
           "floorspace": "40&#13217;",
           "floor": "6階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      },
+      "notified": true
+    },
+    "000003808": {
+      "misses": 1,
+      "record": {
+        "room_id": "000003808",
+        "danchi_id": "20_7020",
+        "danchi_name": "ヴァンガードタワー",
+        "name": "3808号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7020_room.html?JKSS=000003808",
+        "rent": 313000,
+        "commonfee": 9200,
+        "madori": "1LDK",
+        "area": 65.0,
+        "floor": 38,
+        "total_floors": 0,
+        "walk_min": 10,
+        "station_name": "池袋",
+        "address": "豊島区東池袋3-21-21",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "702",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_7020_room.html?JKSS=000003808",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_7020_room.html?JKSS=000003808",
+          "roomNmMain": "",
+          "roomNmSub": "3808号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_7020.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000003808",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_702/20_702_0-00-0000_1TA_RA_01_00003_s.gif",
+          "rent": "313,000円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "9,200円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1LDK",
+          "floorspace": "65&#13217;",
+          "floor": "38階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "233020618": {
+      "misses": 1,
+      "record": {
+        "room_id": "233020618",
+        "danchi_id": "20_2250",
+        "danchi_name": "高島平",
+        "name": "2-33-2号棟 618号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618",
+        "rent": 74600,
+        "commonfee": 4200,
+        "madori": "1DK",
+        "area": 33.0,
+        "floor": 6,
+        "total_floors": 0,
+        "walk_min": 2,
+        "station_name": "高島平",
+        "address": "板橋区高島平2ほか",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "225",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=233020618",
+          "roomNmMain": "2-33-2号棟",
+          "roomNmSub": "618号室",
+          "system": [
+            {
+              "制度_IMG": "btn_urlight5.png",
+              "制度名": "URライト（5年定借）",
+              "制度HTML": "urlight5"
+            }
+          ],
+          "allCount": "3",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
+          "design": [
+            {
+              "デザイン_HTML": "renovation",
+              "デザイン_IMG": "logo_renovation.png",
+              "デザイン名": "リノベーション住宅"
+            }
+          ],
+          "featureParam": [],
+          "id": "233020618",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_225/20_225_2-33-0002_A5ar_RA_01_00003_s.gif",
+          "rent": "74,600円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,200円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1DK",
+          "floorspace": "33&#13217;",
+          "floor": "6階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000001601": {
+      "misses": 1,
+      "record": {
+        "room_id": "000001601",
+        "danchi_id": "20_5180",
+        "danchi_name": "恵比寿ビュータワー",
+        "name": "1601号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+        "rent": 438000,
+        "commonfee": 4500,
+        "madori": "3LDK",
+        "area": 73.0,
+        "floor": 16,
+        "total_floors": 0,
+        "walk_min": 9,
+        "station_name": "恵比寿",
+        "address": "目黒区三田1-4-4",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "518",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_5180_room.html?JKSS=000001601",
+          "roomNmMain": "",
+          "roomNmSub": "1601号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_5180.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000001601",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_518/20_518_0-00-0000_T2bp_RA_01_00016_s.gif",
+          "rent": "438,000円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,500円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "3LDK",
+          "floorspace": "73&#13217;",
+          "floor": "16階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "228041112": {
+      "misses": 1,
+      "record": {
+        "room_id": "228041112",
+        "danchi_id": "20_2250",
+        "danchi_name": "高島平",
+        "name": "2-28-4号棟 1112号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112",
+        "rent": 69500,
+        "commonfee": 4200,
+        "madori": "1DK",
+        "area": 33.0,
+        "floor": 11,
+        "total_floors": 0,
+        "walk_min": 2,
+        "station_name": "高島平",
+        "address": "板橋区高島平2ほか",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "225",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=228041112",
+          "roomNmMain": "2-28-4号棟",
+          "roomNmSub": "1112号室",
+          "system": [
+            {
+              "制度_IMG": "btn_urlight3.png",
+              "制度名": "URライト（3年定借）",
+              "制度HTML": "urlight3"
+            }
+          ],
+          "allCount": "3",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
+          "design": [
+            {
+              "デザイン_HTML": "renovation",
+              "デザイン_IMG": "logo_renovation.png",
+              "デザイン名": "リノベーション住宅"
+            }
+          ],
+          "featureParam": [],
+          "id": "228041112",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20225/2280004/X2cr/RA/Image/20_225_2-28-0004_X2cr_RA_01_00009.gif",
+          "rent": "69,500円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,200円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1DK",
+          "floorspace": "33&#13217;",
+          "floor": "11階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000321009": {
+      "misses": 1,
+      "record": {
+        "room_id": "000321009",
+        "danchi_id": "20_7120",
+        "danchi_name": "ハートアイランド新田四番街",
+        "name": "32号棟 1009号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009",
+        "rent": 151800,
+        "commonfee": 6900,
+        "madori": "2LDK",
+        "area": 69.0,
+        "floor": 10,
+        "total_floors": 0,
+        "walk_min": 22,
+        "station_name": "王子神谷",
+        "address": "足立区新田3-35",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "712",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_7120_room.html?JKSS=000321009",
+          "roomNmMain": "32号棟",
+          "roomNmSub": "1009号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            },
+            {
+              "制度_IMG": "btn_kinkyo_wide.png",
+              "制度名": "近居割WIDE",
+              "制度HTML": "kinkyo_wide"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_7120.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000321009",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_712/20_712_0-00-0032_02_RA_01_00001_s.gif",
+          "rent": "151,800円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "6,900円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "2LDK",
+          "floorspace": "69&#13217;",
+          "floor": "10階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000000701": {
+      "misses": 1,
+      "record": {
+        "room_id": "000000701",
+        "danchi_id": "20_6480",
+        "danchi_name": "中目黒ゲートタウンハイツ",
+        "name": "701号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6480_room.html?JKSS=000000701",
+        "rent": 193300,
+        "commonfee": 9800,
+        "madori": "1K",
+        "area": 38.0,
+        "floor": 7,
+        "total_floors": 0,
+        "walk_min": 1,
+        "station_name": "中目黒",
+        "address": "目黒区上目黒2-1-2",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "648",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_6480_room.html?JKSS=000000701",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_6480_room.html?JKSS=000000701",
+          "roomNmMain": "",
+          "roomNmSub": "701号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_6480.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000000701",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20648/0000000/A/RA/Image/20_648_0-00-0000_A_RA_01_00005.gif",
+          "rent": "193,300円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "9,800円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1K",
+          "floorspace": "38&#13217;",
+          "floor": "7階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "233051011": {
+      "misses": 1,
+      "record": {
+        "room_id": "233051011",
+        "danchi_id": "20_2250",
+        "danchi_name": "高島平",
+        "name": "2-33-5号棟 1011号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
+        "rent": 94500,
+        "commonfee": 4200,
+        "madori": "2DK",
+        "area": 46.0,
+        "floor": 10,
+        "total_floors": 0,
+        "walk_min": 2,
+        "station_name": "高島平",
+        "address": "板橋区高島平2ほか",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "225",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_2250_room.html?JKSS=233051011",
+          "roomNmMain": "2-33-5号棟",
+          "roomNmSub": "1011号室",
+          "system": [
+            {
+              "制度_IMG": "btn_urlight5.png",
+              "制度名": "URライト（5年定借）",
+              "制度HTML": "urlight5"
+            }
+          ],
+          "allCount": "3",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_2250.html",
+          "design": [
+            {
+              "デザイン_HTML": "renovation",
+              "デザイン_IMG": "logo_renovation.png",
+              "デザイン名": "リノベーション住宅"
+            }
+          ],
+          "featureParam": [],
+          "id": "233051011",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://chintai.r6.ur-net.go.jp/chintai/img_madori/20/20_225/20_225_2-33-0005_C1cr_RA_01_00005_s.gif",
+          "rent": "94,500円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,200円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "2DK",
+          "floorspace": "46&#13217;",
+          "floor": "10階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000010505": {
+      "misses": 1,
+      "record": {
+        "room_id": "000010505",
+        "danchi_id": "20_3800",
+        "danchi_name": "エステート一之江（エステート松江）",
+        "name": "1号棟 505号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+        "rent": 121300,
+        "commonfee": 5000,
+        "madori": "3DK",
+        "area": 67.0,
+        "floor": 5,
+        "total_floors": 0,
+        "walk_min": 14,
+        "station_name": "一之江",
+        "address": "江戸川区松江7-26-1ほか",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "380",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_3800_room.html?JKSS=000010505",
+          "roomNmMain": "1号棟",
+          "roomNmSub": "505号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_3800.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000010505",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20380/0000001/E/RA/Image/20_380_0-00-0001_E_RA_01_00008.gif",
+          "rent": "121,300円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "5,000円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "3DK",
+          "floorspace": "67&#13217;",
+          "floor": "5階",
+          "urlDetail": null,
+          "urlDetail_sp": null,
+          "feature": null
+        }
+      }
+    },
+    "000000402": {
+      "misses": 1,
+      "record": {
+        "room_id": "000000402",
+        "danchi_id": "20_4030",
+        "danchi_name": "グリーンプラザ加賀",
+        "name": "402号室",
+        "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402",
+        "rent": 139400,
+        "commonfee": 4000,
+        "madori": "1LDK",
+        "area": 46.0,
+        "floor": 4,
+        "total_floors": 0,
+        "walk_min": 9,
+        "station_name": "板橋区役所前",
+        "address": "板橋区加賀1-10-14",
+        "prefecture": "tokyo",
+        "source": {
+          "shisya": "20",
+          "danchi": "403",
+          "shikibetu": "0",
+          "roomLinkPc": "/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402",
+          "roomLinkSp": "/chintai/sp/kanto/tokyo/20_4030_room.html?JKSS=000000402",
+          "roomNmMain": "",
+          "roomNmSub": "402号室",
+          "system": [
+            {
+              "制度_IMG": "btn_kinkyo.png",
+              "制度名": "近居割",
+              "制度HTML": "kinkyo"
+            }
+          ],
+          "allCount": "1",
+          "pageIndexRoom": "0",
+          "rowMaxNext": "10",
+          "rowMax": "5",
+          "allRoomUrl": "/chintai/kanto/tokyo/20_4030.html",
+          "design": [],
+          "featureParam": [],
+          "id": "000000402",
+          "year": null,
+          "name": null,
+          "shikikin": null,
+          "requirement": null,
+          "madori": "https://sumai.r6.ur-net.go.jp//chintai/recruit/ArrNormal/10/20403/0000000/A/RA/Image/20_403_0-00-0000_A_RA_01_00007.gif",
+          "rent": "139,400円",
+          "rent_normal": "",
+          "rent_normal_css": " dn",
+          "commonfee": "4,000円",
+          "commonfee_sp": null,
+          "status": null,
+          "type": "1LDK",
+          "floorspace": "46&#13217;",
+          "floor": "4階",
           "urlDetail": null,
           "urlDetail_sp": null,
           "feature": null
